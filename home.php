@@ -1,1 +1,1 @@
-Hi Welcome to Our Website
+Hi Welcome to Our Store
